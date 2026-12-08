@@ -17,7 +17,7 @@ header {
     gap: 10px;
     background-size: cover;
     width: 100%;
-    height: 1115px;
+    
     background-image: url(../img/hero\ section.png);
     background-repeat: no-repeat;
     display: flex;
@@ -186,7 +186,7 @@ main p {
 main #eventos {
     background-image: url(../img/eventos.png);
     display: inline-flex;
-    height: 1080px;
+    height: fit-content;
     justify-content: center;
     display: flex;
     flex-direction: column;
@@ -509,7 +509,7 @@ main #eventos {
     background: url(../img/rutas\ y\ etapas\ San\ Pablo.png);
     display: flex;
     width: 100%;
-    height: 1080px;
+    height: fit-content;
     flex-direction: column;
     align-items: center;
     background-repeat: no-repeat;
@@ -1068,8 +1068,5 @@ footer #fondo p {
         section section header {
             width: 390px;
             height: 880px;
-            position: absolute;
-            top: 100%;
-            left: -100%;
-
+            
         }
