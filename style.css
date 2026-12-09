@@ -17,7 +17,7 @@ header {
     gap: 10px;
     background-size: cover;
     width: 100%;
-    
+
     background-image: url(../img/hero\ section.png);
     background-repeat: no-repeat;
     display: flex;
@@ -33,6 +33,7 @@ header {
 
 header nav #menu-btn {
     cursor: pointer;
+    height: 50px;
 }
 
 header nav {
@@ -41,7 +42,7 @@ header nav {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    padding: 100px;
+    padding: 80px;
     font-size: 10px;
     align-items: center;
     position: fixed;
@@ -652,7 +653,7 @@ main #eventos {
     background-image: url(../img/galeria\ sp\ 1.png);
     display: flex;
     width: 100%;
-    height: 1080px;
+    height: fit-content;
     flex-direction: column;
     align-items: center;
     background-repeat: no-repeat;
@@ -698,7 +699,7 @@ main #eventos {
     background-image: url(../img/noticias\ escritorio.png);
     display: flex;
     width: 100%x;
-    height: 1024px;
+    height: fit-content;
     padding: 10px;
     flex-direction: column;
     align-items: center;
@@ -883,13 +884,13 @@ main #eventos {
     padding: 0px 50px 50px 50px;
 }
 
-.forma #formapago button {
+.forma #formapago #conf button {
 
     width: 265px;
     height: 52px;
     align-items: center;
     gap: 10px;
-    border-radius: 50px 15px;
+    border-radius: 15px 15px;
     background: #DFFF00;
     font-size: 36px;
 
@@ -999,26 +1000,7 @@ footer p {
     display: flex;
 }
 
-footer button {
-    display: flex;
-    width: 350px;
-    height: 40px;
-    padding: 10px;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    flex-shrink: 0;
-    border-radius: 150px 15px;
-    background: #DFFF00;
-    justify-content: center;
-    margin-top: 100px;
-    color: #000;
-    font-family: Jost;
-    font-size: 36px;
-    font-style: italic;
-    font-weight: 700;
-    line-height: normal;
-}
+
 
 footer #fondo {
     width: 1540px;
@@ -1067,6 +1049,21 @@ footer #fondo p {
 
         section section header {
             width: 390px;
-            height: 880px;
-            
+
+
         }
+
+
+        header nav {
+            width: 390px;
+        }
+
+        header h1 {
+            font-size: 150px;
+        }
+
+
+
+    }
+
+
