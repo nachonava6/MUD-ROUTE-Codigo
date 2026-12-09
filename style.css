@@ -1135,9 +1135,17 @@ footer #fondo p {
         section section header #cont-hero #hero-girl {
             height: 442px;
         }
-#sobre-nosotros{
-    font-size: 15px;
-}
+
+        #sobre-nosotros {
+            font-size: 15px;
+        }
+
+        main h2 {
+            font-size: 36px;
+        }
+         main p{
+            font-size: 16px;
+         }
     }
 
 
