@@ -671,28 +671,93 @@ main #eventos {
     line-height: normal;
 }
 
-.galeria-sp #dragon1 {
-    width: 722px;
-    height: 541px;
-    aspect-ratio: 359/269;
+.galeria-sp {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    aspect-ratio: 1280 / 720;
+    margin: 30px auto;
 }
 
-.galeria-sp #dragon2 {
+/* Estilos generales de las imágenes */
+
+.imagen {
     position: absolute;
-    top: 250px;
-    left: 100px;
+    object-fit: cover;
+    border: 2px solid #123e68;
+    transition: all 0.7s ease;
 }
 
-.galeria-sp #dragon3 {
-    position: absolute;
-    top: 630px;
+/* POSICIÓN 1: Centro superior */
+
+.posicion1 {
+    width: 61%;
+    height: 65.5%;
+    top: 9.3%;
+    left: 19.8%;
+    z-index: 3;
 }
 
-.galeria-sp #dragon4 {
-    position: absolute;
-    top: 250px;
-    right: 100px;
+/* POSICIÓN 2: Derecha */
+
+.posicion2 {
+    width: 38%;
+    height: 38.8%;
+    top: 22.7%;
+    left: 58.8%;
+    z-index: 2;
 }
+
+/* POSICIÓN 3: Inferior */
+
+.posicion3 {
+    width: 41.4%;
+    height: 28.6%;
+    top: 70.4%;
+    left: 28.4%;
+    z-index: 2;
+}
+
+/* POSICIÓN 4: Izquierda */
+
+.posicion4 {
+    width: 38%;
+    height: 38.8%;
+    top: 22.7%;
+    left: 1.7%;
+    z-index: 2;
+}
+
+/* Flechas */
+
+.flecha {
+    position: absolute;
+    top: 0;
+    background: none;
+    border: none;
+    font-size: 55px;
+    cursor: pointer;
+    z-index: 10;
+    color: black;
+}
+
+.izquierda {
+    left: 7%;
+}
+
+.derecha {
+    right: 7%;
+}
+
+/* Efecto al pasar el mouse */
+
+.flecha:hover {
+    color: #1e6091;
+}
+
+/* Adaptación para pantallas pequeñas */
+
+
 
 
 #noticias {
@@ -1056,10 +1121,11 @@ footer #fondo p {
 
         header nav {
             width: 390px;
+            min-width: 390px;
         }
 
         header h1 {
-            font-size: 150px;
+            font-size: 100px;
         }
 
 
