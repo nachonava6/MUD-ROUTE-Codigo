@@ -161,6 +161,7 @@ nav .menu-ham #opciones #nos {
     padding: 100px 26px;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     gap: 60px;
 }
 
@@ -1119,16 +1120,24 @@ footer #fondo p {
         }
 
 
-        header nav {
+        section section header nav {
             width: 390px;
         }
 
-        header h1 {
+        section section header h1 {
             font-size: 100px;
         }
 
+        section section header h1 {
+            font-size: 60px;
+        }
 
-
+        section section header #cont-hero #hero-girl {
+            height: 442px;
+        }
+#sobre-nosotros{
+    font-size: 15px;
+}
     }
 
 
