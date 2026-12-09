@@ -1121,7 +1121,6 @@ footer #fondo p {
 
         header nav {
             width: 390px;
-            min-width: 390px;
         }
 
         header h1 {
@@ -1133,3 +1132,4 @@ footer #fondo p {
     }
 
 
+}
