@@ -1113,6 +1113,10 @@ footer #fondo p {
             display: inline-block;
         }
 
+        section section {
+            width: 390px;
+        }
+
         section section header {
             width: 390px;
 
@@ -1125,16 +1129,16 @@ footer #fondo p {
         }
 
         section section header h1 {
-            font-size: 100px;
-            color: #123e68;
+            font-size: 60px;
+
         }
 
         section section header h1 {
-            font-size: 60px;
+            font-size: 40px;
         }
 
         section section header #cont-hero #hero-girl {
-            height: 442px;
+            width: 300px;
         }
 
         #sobre-nosotros {
@@ -1149,8 +1153,12 @@ footer #fondo p {
             font-size: 16px;
         }
 
-        main #eventos h2{
+        main #eventos h2 {
             font-size: 36px;
+        }
+
+        main #eventos #cal-hor-scr i {
+            font-size: 35px;
         }
     }
 
