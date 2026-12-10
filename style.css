@@ -1146,19 +1146,17 @@ footer #fondo p {
         main #eventos #cal-hor-scr i {
             font-size: 35px;
         }
-.rutas-sp h2{
-    font-size: 36px;
-}
-.rutas-sp p{
-    font-size: 14px
-}
-.rutas-sp #contenido-etapas #mapa{
-    width: 310x;
-}
 
+        .rutas-sp h2 {
+            font-size: 36px;
+        }
 
+        .rutas-sp p {
+            font-size: 14px
+        }
 
+        .rutas-sp #contenido-etapas #mapa {
+            width: 310x;
+        }
     }
-
-
 }
